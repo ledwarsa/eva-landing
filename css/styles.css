@@ -532,6 +532,12 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 @media (max-width: 992px) {
+    .stages-title-star {
+        width: 85px !important;
+        right: -115px !important;
+        top: -24px !important;
+    }
+
     .nav-links {
         display: none;
         position: absolute;
@@ -561,6 +567,12 @@ h1, h2, h3, h4, h5, h6 {
     }
 }
 @media (max-width: 768px) {
+    .stages-title-star {
+        width: 52px !important;
+        right: -67px !important;
+        top: -5px !important;
+    }
+
     .hero-content {
         flex-direction: column;
     }
@@ -579,4 +591,16 @@ h1, h2, h3, h4, h5, h6 {
     .stages-subtitle { font-size: 2rem !important; margin-bottom: 30px !important; }
     .stages-section { padding: 40px 0 !important; }
     .enrollment-section h2 { font-size: 1.6rem !important; }
+}
+
+@media (max-width: 480px) {
+    .stages-title-block {
+        transform: translateX(-20px);
+    }
+
+    .stages-title-star {
+        width: 34px !important;
+        right: -40px !important;
+        top: 4px !important;
+    }
 }

@@ -4,10 +4,10 @@ const StagesSection = {
             <div class="container" style="max-width: 1100px; margin: 0 auto; padding: 0 20px;">
                 
                 <!-- Title -->
-                <div style="display: inline-block; position: relative; margin-bottom: 80px;">
+                <div class="stages-title-block" style="display: inline-block; position: relative; margin-bottom: 80px;">
                     <h2 style="color: #6353b3; font-size: 2.8rem; font-weight: 800; margin: 0; line-height: 1.1;">Etapa Formativa</h2>
                     <p style="color: #6353b3; font-size: 1.8rem; font-weight: 600; margin: 0; font-style: italic;">(3 meses)</p>
-                    <img src="assets/estrella2.png" alt="Estrellas decorativas" style="position: absolute; right: -165px; top: -38px; width: 115px; height: auto; object-fit: contain;">
+                    <img class="stages-title-star" src="assets/estrella2.png" alt="Estrellas decorativas" style="position: absolute; right: -165px; top: -38px; width: 115px; height: auto; object-fit: contain;">
                 </div>
                 
                 <!-- Cards Grid -->

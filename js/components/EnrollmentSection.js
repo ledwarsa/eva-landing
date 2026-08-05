@@ -17,7 +17,7 @@ const EnrollmentSection = {
                     
                     <!-- Right: Enrollment Details & Button -->
                     <div style="flex: 0 1 480px; min-width: 300px; text-align: left;">
-                        <h2 style="color: #6353b3; font-size: 1.8rem; font-weight: 800; margin-bottom: 5px; text-transform: uppercase; letter-spacing: 1px;">INSCRIPCIONES ABIERTAS</h2>
+                        <h2 style="color: #s; font-size: 1.8rem; font-weight: 800; margin-bottom: 5px; text-transform: uppercase; letter-spacing: 1px;">INSCRIPCIONES ABIERTAS</h2>
                         <p style="color: #444; font-size: 1.05rem; margin-bottom: 15px;">
                             <strong>FECHA DE CIERRE CONVOCATORIA:</strong> 10 de julio del 2026
                         </p>
@@ -66,7 +66,7 @@ const EnrollmentSection = {
                     </div>
                     
                     <!-- Right: Video/Image Thumbnail -->
-                    <div style="flex: 1; min-width: 300px; text-align: center; display: flex; justify-content: flex-end;">
+                    <div style="flex: 1; min-width: 300px; text-align: center; display: flex; justify-content: flex-end; align items: center;">
                         <div style="position: relative; display: inline-block; box-shadow: 0 10px 25px rgba(0,0,0,0.15); border-radius: 8px; overflow: hidden; max-width: 350px;">
                             <img src="https://redcontraelabusosexual.org/wp-content/uploads/2026/02/clausura-eva-25.png" alt="Graduación EVAs" style="width: 100%; display: block; border-radius: 8px;">
                             <!-- Fake Play Overlay (Optional, if it's supposed to be a clickable video) -->
