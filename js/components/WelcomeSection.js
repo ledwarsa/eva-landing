@@ -1,7 +1,6 @@
 const WelcomeSection = {
     template: `
-        <section class="welcome-section" style="position: relative; padding: 40px 0 80px; overflow: hidden; background: #fff;">
-            
+<section class="welcome-section" style="position: relative; z-index: 2; padding: 40px 0 140px; margin-bottom: -100px; overflow: hidden; background: #fff; border-radius: 0 0 50% 50% / 0 0 100px 100px;">            
             <div class="container" style="max-width: 850px; margin: 0 auto; padding: 0 20px; position: relative; z-index: 10;">
                 
                 <!-- Decorative Top Right Star -->
@@ -29,8 +28,9 @@ const WelcomeSection = {
                     
                     <p style="margin-bottom: 20px;">Y lo mejor de todo, ¡no irás sola en este camino! Te cuento algo estupendo de este Club: brindamos espacios (incluso después de la graduación) para que conozcas a las demás participantes y así puedas empezar a construir una red de apoyo entre amigas. Qué genial, ¿no? Así que, ¡adelante, es hora de cambiar la perspectiva y hacerlo juntas!</p>
                     
-                    <div style="text-align: right; margin-top: 50px; display: flex; justify-content: flex-end; align-items: center;">
-                        <img src="https://redcontraelabusosexual.org/wp-content/uploads/2026/02/firma.png" alt="Firma Lisa Marie W." style="max-width: 320px;">
+                    <div style="width: 100%; margin-top: 50px; display: flex; justify-content: space-between; align-items: center; gap: 30px;">
+                        <img src="assets/estrella1.png" alt="Estrella decorativa" style="display: block; width: 170px; max-width: 25%; height: auto; object-fit: contain;">
+                        <img src="https://redcontraelabusosexual.org/wp-content/uploads/2026/02/firma.png" alt="Firma Lisa Marie W." style="display: block; width: 320px; max-width: 65%; height: auto;">
                     </div>
                 </div>
                 

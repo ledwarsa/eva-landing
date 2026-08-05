@@ -1,6 +1,6 @@
 const FeaturesSection = {
     template: `
-        <section class="features-section" style="background-color: #f1eef8; padding: 70px 0; position: relative; overflow: hidden;">
+        <section class="features-section" style="background-color: #f1eef8; padding: 170px 0 120px; margin: 0 0 80px; border-radius: 0 0 50% 50% / 0 0 100px 100px; position: relative; z-index: 1; overflow: hidden;">
             
             <!-- Decorative White Curved Background Lines -->
             <div style="position: absolute; top: -30%; right: -10%; width: 60%; height: 160%; border: 4px solid rgba(255,255,255,0.5); border-radius: 50%; z-index: 0; pointer-events: none;"></div>
