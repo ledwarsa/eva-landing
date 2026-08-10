@@ -35,20 +35,16 @@ const HeroSection = {
                                 <path d="M 50 0 Q 50 50 100 50 Q 50 50 50 100 Q 50 50 0 50 Q 50 50 50 0 Z"></path>
                             </svg>
                             
-                            <!-- Left star + swoosh -->
+                            <!-- Left star -->
                             <svg viewBox="0 0 200 100" style="position: absolute; top: 70px; left: 50px; width: 220px; height: 100px; fill: none; stroke: #8972c8; stroke-width: 3.5; stroke-linecap: round; opacity: 0.8; overflow: visible;">
                                 <!-- Star at 20, 20 (radius 20) -->
                                 <path d="M 20 0 Q 20 20 40 20 Q 20 20 20 40 Q 20 20 0 20 Q 20 20 20 0 Z" fill="#8972c8" stroke="none"></path>
-                                <!-- Swoosh -->
-                                <path d="M 40 20 Q 120 50 180 40"></path>
                             </svg>
                             
-                            <!-- Right star + swoosh -->
+                            <!-- Right star -->
                             <svg viewBox="0 0 200 100" style="position: absolute; top: 100px; left: 350px; width: 200px; height: 100px; fill: none; stroke: #8972c8; stroke-width: 3.5; stroke-linecap: round; opacity: 0.8; overflow: visible;">
                                 <!-- Star at 20, 20 (radius 20) -->
                                 <path d="M 20 0 Q 20 20 40 20 Q 20 20 20 40 Q 20 20 0 20 Q 20 20 20 0 Z" fill="#8972c8" stroke="none"></path>
-                                <!-- Swoosh -->
-                                <path d="M 40 20 Q 110 50 180 -10"></path>
                             </svg>
                             
                             <!-- Mariposa (Butterfly) -->
@@ -60,4 +56,3 @@ const HeroSection = {
         </section>
     `
 }
-
